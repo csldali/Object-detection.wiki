@@ -20,7 +20,6 @@
 
 <a name="Quickstart"></a>
 ### Quickstart
-<br /><br /><br />
 
 #### ---------first-----
    github Object-detection repository.
