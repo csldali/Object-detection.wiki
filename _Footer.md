@@ -23,16 +23,16 @@
 +<a name="Video"></a>
  ### Video
 -   
-+<br /><br /><br />  
+<br />  
  
 +<a name="Quickstart"></a>
  ### Quickstart
-+<br /><br /><br />
+<br />
  
  #### ---------first-----
     github Object-detection repository.
 -
-+<br /><br /><br />
+<br />
  
  
  #### ---------second-----
@@ -40,14 +40,14 @@
  
  Note:: "boxNew_longDistance_linemod_xtion_templates.yml" and "/home/usename/youworkspace/src/linemod_pose_est/config/data/boxNew_longDistance_linemod_xtion_renderer_params.yml" means trained template ,
         this is box template , if you want to get other template , you can use renderer.cpp to train new template , but you need to change some argument in renderer.cpp .
-+<br /><br /><br />
+<br />
  
 -
 +<a name="Structure"></a>
  ### Structure
       First you need to open xtion , sencond you need operate linemod_pose_estimation ,finally
  you will receive object pose topic w.r.t robot base .
-+<br /><br /><br />
+<br />
  
 -
 +<a name="FAQ"></a>
