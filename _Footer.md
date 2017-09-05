@@ -14,22 +14,20 @@
 -３、Quickstart
 -４、Structure
 -５、FAQ
-+<br /><br /><br />
+<br />
  
-+<a name="Summary"></a>
+<a name="Summary"></a>
  ### Summary
  　　　Ｉ use linemod alogrithm to detect object , it is very easy! 
  
-+<a name="Video"></a>
+<a name="Video"></a>
  ### Video
  
-+<a name="Quickstart"></a>
+<a name="Quickstart"></a>
  ### Quickstart
  
  #### ---------first-----
     github Object-detection repository.
--
-<br />
  
  
  #### ---------second-----
@@ -37,16 +35,15 @@
  
  Note:: "boxNew_longDistance_linemod_xtion_templates.yml" and "/home/usename/youworkspace/src/linemod_pose_est/config/data/boxNew_longDistance_linemod_xtion_renderer_params.yml" means trained template ,
         this is box template , if you want to get other template , you can use renderer.cpp to train new template , but you need to change some argument in renderer.cpp .
-<br />
+
  
--
-+<a name="Structure"></a>
+
+<a name="Structure"></a>
  ### Structure
       First you need to open xtion , sencond you need operate linemod_pose_estimation ,finally
  you will receive object pose topic w.r.t robot base .
-<br />
  
--
-+<a name="FAQ"></a>
+
+<a name="FAQ"></a>
  ### FAQ
       If you have any question, please send email to 2324636303@qq.com .
