@@ -22,12 +22,9 @@
  
 +<a name="Video"></a>
  ### Video
--   
-<br />  
  
 +<a name="Quickstart"></a>
  ### Quickstart
-<br />
  
  #### ---------first-----
     github Object-detection repository.
