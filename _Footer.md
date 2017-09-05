@@ -31,7 +31,6 @@
  
  
  #### ---------second-----
-@@ -47,13 +52,15 @@ SUBSYSTEM=="usb", ATTR{idProduct}=="0609", ATTR{idVendor}=="1d27", MODE:="0666",
  
  Note:: "boxNew_longDistance_linemod_xtion_templates.yml" and "/home/usename/youworkspace/src/linemod_pose_est/config/data/boxNew_longDistance_linemod_xtion_renderer_params.yml" means trained template ,
         this is box template , if you want to get other template , you can use renderer.cpp to train new template , but you need to change some argument in renderer.cpp .
